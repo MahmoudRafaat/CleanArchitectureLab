@@ -9,21 +9,53 @@
 /* Begin PBXBuildFile section */
 		B30FD92D2FB25A3200864747 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD92C2FB25A3200864747 /* AppDelegate.swift */; };
 		B30FD92F2FB25A3200864747 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD92E2FB25A3200864747 /* SceneDelegate.swift */; };
-		B30FD9312FB25A3200864747 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9302FB25A3200864747 /* ViewController.swift */; };
 		B30FD9342FB25A3200864747 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B30FD9322FB25A3200864747 /* Main.storyboard */; };
 		B30FD9362FB25A3300864747 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B30FD9352FB25A3300864747 /* Assets.xcassets */; };
 		B30FD9392FB25A3300864747 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B30FD9372FB25A3300864747 /* LaunchScreen.storyboard */; };
+		B30FD9632FB25AE700864747 /* ProductResponseDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9452FB25AE600864747 /* ProductResponseDTO.swift */; };
+		B30FD9642FB25AE700864747 /* ProductDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9462FB25AE600864747 /* ProductDTO.swift */; };
+		B30FD9652FB25AE700864747 /* ProductsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9482FB25AE600864747 /* ProductsRepository.swift */; };
+		B30FD9662FB25AE700864747 /* ProductsEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD94A2FB25AE600864747 /* ProductsEndpoint.swift */; };
+		B30FD9672FB25AE700864747 /* ProductsAPIDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD94B2FB25AE600864747 /* ProductsAPIDataSource.swift */; };
+		B30FD9682FB25AE700864747 /* ProductsRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD94E2FB25AE600864747 /* ProductsRepositoryProtocol.swift */; };
+		B30FD9692FB25AE700864747 /* Product.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9502FB25AE600864747 /* Product.swift */; };
+		B30FD96A2FB25AE700864747 /* ProductListUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9522FB25AE600864747 /* ProductListUseCase.swift */; };
+		B30FD96B2FB25AE700864747 /* ProductListUseCaseProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9532FB25AE600864747 /* ProductListUseCaseProtocol.swift */; };
+		B30FD96C2FB25AE700864747 /* ProductsPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9562FB25AE600864747 /* ProductsPresenter.swift */; };
+		B30FD96D2FB25AE700864747 /* ProductsPresenterProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9572FB25AE600864747 /* ProductsPresenterProtocol.swift */; };
+		B30FD96E2FB25AE700864747 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9592FB25AE600864747 /* ViewController.swift */; };
+		B30FD96F2FB25AE700864747 /* ProductViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD95B2FB25AE600864747 /* ProductViewModel.swift */; };
+		B30FD9702FB25AE700864747 /* ProductRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD95D2FB25AE600864747 /* ProductRouter.swift */; };
+		B30FD9712FB25AE700864747 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9602FB25AE700864747 /* NetworkClient.swift */; };
+		B30FD9722FB25AE700864747 /* NetworkClientProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9612FB25AE700864747 /* NetworkClientProtocol.swift */; };
+		B30FD9732FB25AE700864747 /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30FD9622FB25AE700864747 /* Endpoint.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		B30FD9292FB25A3200864747 /* CleanArchLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CleanArchLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B30FD92C2FB25A3200864747 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		B30FD92E2FB25A3200864747 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		B30FD9302FB25A3200864747 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		B30FD9332FB25A3200864747 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		B30FD9352FB25A3300864747 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B30FD9382FB25A3300864747 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		B30FD93A2FB25A3300864747 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B30FD9452FB25AE600864747 /* ProductResponseDTO.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductResponseDTO.swift; sourceTree = "<group>"; };
+		B30FD9462FB25AE600864747 /* ProductDTO.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductDTO.swift; sourceTree = "<group>"; };
+		B30FD9482FB25AE600864747 /* ProductsRepository.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductsRepository.swift; sourceTree = "<group>"; };
+		B30FD94A2FB25AE600864747 /* ProductsEndpoint.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductsEndpoint.swift; sourceTree = "<group>"; };
+		B30FD94B2FB25AE600864747 /* ProductsAPIDataSource.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductsAPIDataSource.swift; sourceTree = "<group>"; };
+		B30FD94E2FB25AE600864747 /* ProductsRepositoryProtocol.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductsRepositoryProtocol.swift; sourceTree = "<group>"; };
+		B30FD9502FB25AE600864747 /* Product.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Product.swift; sourceTree = "<group>"; };
+		B30FD9522FB25AE600864747 /* ProductListUseCase.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductListUseCase.swift; sourceTree = "<group>"; };
+		B30FD9532FB25AE600864747 /* ProductListUseCaseProtocol.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductListUseCaseProtocol.swift; sourceTree = "<group>"; };
+		B30FD9562FB25AE600864747 /* ProductsPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductsPresenter.swift; sourceTree = "<group>"; };
+		B30FD9572FB25AE600864747 /* ProductsPresenterProtocol.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductsPresenterProtocol.swift; sourceTree = "<group>"; };
+		B30FD9592FB25AE600864747 /* ViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		B30FD95B2FB25AE600864747 /* ProductViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductViewModel.swift; sourceTree = "<group>"; };
+		B30FD95D2FB25AE600864747 /* ProductRouter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductRouter.swift; sourceTree = "<group>"; };
+		B30FD9602FB25AE700864747 /* NetworkClient.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		B30FD9612FB25AE700864747 /* NetworkClientProtocol.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NetworkClientProtocol.swift; sourceTree = "<group>"; };
+		B30FD9622FB25AE700864747 /* Endpoint.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Endpoint.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,15 +88,175 @@
 		B30FD92B2FB25A3200864747 /* CleanArchLab */ = {
 			isa = PBXGroup;
 			children = (
-				B30FD92C2FB25A3200864747 /* AppDelegate.swift */,
-				B30FD92E2FB25A3200864747 /* SceneDelegate.swift */,
-				B30FD9302FB25A3200864747 /* ViewController.swift */,
+				B30FD9402FB25A8100864747 /* App */,
+				B30FD95E2FB25AE700864747 /* Core */,
+				B30FD9412FB25AE600864747 /* Modules */,
 				B30FD9322FB25A3200864747 /* Main.storyboard */,
 				B30FD9352FB25A3300864747 /* Assets.xcassets */,
 				B30FD9372FB25A3300864747 /* LaunchScreen.storyboard */,
 				B30FD93A2FB25A3300864747 /* Info.plist */,
 			);
 			path = CleanArchLab;
+			sourceTree = "<group>";
+		};
+		B30FD9402FB25A8100864747 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD92C2FB25A3200864747 /* AppDelegate.swift */,
+				B30FD92E2FB25A3200864747 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B30FD9412FB25AE600864747 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9422FB25AE600864747 /* Product List */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		B30FD9422FB25AE600864747 /* Product List */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9432FB25AE600864747 /* Data */,
+				B30FD94C2FB25AE600864747 /* Domain */,
+				B30FD9542FB25AE600864747 /* Presentation */,
+			);
+			path = "Product List";
+			sourceTree = "<group>";
+		};
+		B30FD9432FB25AE600864747 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9442FB25AE600864747 /* DTO */,
+				B30FD9472FB25AE600864747 /* Repository */,
+				B30FD9492FB25AE600864747 /* API */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		B30FD9442FB25AE600864747 /* DTO */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9452FB25AE600864747 /* ProductResponseDTO.swift */,
+				B30FD9462FB25AE600864747 /* ProductDTO.swift */,
+			);
+			path = DTO;
+			sourceTree = "<group>";
+		};
+		B30FD9472FB25AE600864747 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9482FB25AE600864747 /* ProductsRepository.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		B30FD9492FB25AE600864747 /* API */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD94A2FB25AE600864747 /* ProductsEndpoint.swift */,
+				B30FD94B2FB25AE600864747 /* ProductsAPIDataSource.swift */,
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		B30FD94C2FB25AE600864747 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD94D2FB25AE600864747 /* Repositories Interfaces */,
+				B30FD94F2FB25AE600864747 /* Model */,
+				B30FD9512FB25AE600864747 /* Use Cases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		B30FD94D2FB25AE600864747 /* Repositories Interfaces */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD94E2FB25AE600864747 /* ProductsRepositoryProtocol.swift */,
+			);
+			path = "Repositories Interfaces";
+			sourceTree = "<group>";
+		};
+		B30FD94F2FB25AE600864747 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9502FB25AE600864747 /* Product.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		B30FD9512FB25AE600864747 /* Use Cases */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9532FB25AE600864747 /* ProductListUseCaseProtocol.swift */,
+				B30FD9522FB25AE600864747 /* ProductListUseCase.swift */,
+			);
+			path = "Use Cases";
+			sourceTree = "<group>";
+		};
+		B30FD9542FB25AE600864747 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9552FB25AE600864747 /* Presenter */,
+				B30FD9582FB25AE600864747 /* View */,
+				B30FD95A2FB25AE600864747 /* View Model */,
+				B30FD95C2FB25AE600864747 /* Router */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		B30FD9552FB25AE600864747 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9562FB25AE600864747 /* ProductsPresenter.swift */,
+				B30FD9572FB25AE600864747 /* ProductsPresenterProtocol.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		B30FD9582FB25AE600864747 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9592FB25AE600864747 /* ViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		B30FD95A2FB25AE600864747 /* View Model */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD95B2FB25AE600864747 /* ProductViewModel.swift */,
+			);
+			path = "View Model";
+			sourceTree = "<group>";
+		};
+		B30FD95C2FB25AE600864747 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD95D2FB25AE600864747 /* ProductRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		B30FD95E2FB25AE700864747 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD95F2FB25AE700864747 /* Network */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		B30FD95F2FB25AE700864747 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				B30FD9602FB25AE700864747 /* NetworkClient.swift */,
+				B30FD9612FB25AE700864747 /* NetworkClientProtocol.swift */,
+				B30FD9622FB25AE700864747 /* Endpoint.swift */,
+			);
+			path = Network;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -138,9 +330,25 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B30FD9312FB25A3200864747 /* ViewController.swift in Sources */,
+				B30FD96E2FB25AE700864747 /* ViewController.swift in Sources */,
+				B30FD96A2FB25AE700864747 /* ProductListUseCase.swift in Sources */,
+				B30FD96C2FB25AE700864747 /* ProductsPresenter.swift in Sources */,
 				B30FD92D2FB25A3200864747 /* AppDelegate.swift in Sources */,
+				B30FD9712FB25AE700864747 /* NetworkClient.swift in Sources */,
+				B30FD9662FB25AE700864747 /* ProductsEndpoint.swift in Sources */,
+				B30FD9632FB25AE700864747 /* ProductResponseDTO.swift in Sources */,
+				B30FD9652FB25AE700864747 /* ProductsRepository.swift in Sources */,
+				B30FD9702FB25AE700864747 /* ProductRouter.swift in Sources */,
+				B30FD96B2FB25AE700864747 /* ProductListUseCaseProtocol.swift in Sources */,
+				B30FD9722FB25AE700864747 /* NetworkClientProtocol.swift in Sources */,
+				B30FD96D2FB25AE700864747 /* ProductsPresenterProtocol.swift in Sources */,
+				B30FD9682FB25AE700864747 /* ProductsRepositoryProtocol.swift in Sources */,
+				B30FD9732FB25AE700864747 /* Endpoint.swift in Sources */,
 				B30FD92F2FB25A3200864747 /* SceneDelegate.swift in Sources */,
+				B30FD9692FB25AE700864747 /* Product.swift in Sources */,
+				B30FD9642FB25AE700864747 /* ProductDTO.swift in Sources */,
+				B30FD96F2FB25AE700864747 /* ProductViewModel.swift in Sources */,
+				B30FD9672FB25AE700864747 /* ProductsAPIDataSource.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
